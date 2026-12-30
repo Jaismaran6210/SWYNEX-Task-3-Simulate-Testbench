@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,Pending simulator run,Pending,Capture simulator output for normal case
+T02,Missing/unknown input (input_a=x),x,Pending simulator run,Pending,Capture simulator output showing x propagation
+T03,Constraint violation (input_a=z),x,Pending simulator run,Pending,Capture simulator output showing non-binary input handling
